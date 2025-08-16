@@ -3,7 +3,7 @@ import build from '@/assets/build.svg';
 import actionKey from '@/assets/action_key.svg';
 import search from '@/assets/sync_saved_locally.svg';
 
-const Features = () => {
+const Services = () => {
   const features = [
     {
       icon: <img src={search} alt="Icone Lupa"/>,
@@ -55,4 +55,4 @@ const Features = () => {
   );
 };
 
-export default Features;
+export default Services;
