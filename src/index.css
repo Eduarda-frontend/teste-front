@@ -18,7 +18,7 @@ All colors MUST be HSL.
     --font-archivo: 'Archivo', sans-serif;
 
     --font-color-header:#F6F7FB;
-    --font-color-primary:#210140;
+    --font-color-primary:270 100% 13%;
 
     --card: 0 0% 100%;
     --card-foreground: 222.2 84% 4.9%;
