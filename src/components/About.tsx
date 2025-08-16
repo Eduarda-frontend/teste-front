@@ -3,7 +3,6 @@ import brush from '@/assets/brush.svg';
 import atr from '@/assets/atr.svg';
 import chess from '@/assets/chess.svg';
 
-
 const Services = () => {
   const about = [
     {
@@ -47,7 +46,6 @@ const Services = () => {
           <p className="text-gray-600 mb-16 lg:mb-0 pe-5 font-urbanist text-2xl">
             Somos uma <strong>equipe apaixonada</strong> por <strong>transformar</strong> conceitos em experiências digitais inesquecíveis. <strong>Combinando design criativo, desenvolvimento habilidoso e estratégia digital inteligente</strong>, estamos aqui para transform ar suas ideias em realidade digital.
           </p>
-
       </div>
     </section>
   );

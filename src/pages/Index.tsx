@@ -1,6 +1,6 @@
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
-import CTA from "@/components/CTA";
+import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import  Header  from "@/components/Header";
 import OurWork from "@/components/OurWork";
@@ -15,7 +15,7 @@ const Index = () => {
       <Services />
       <OurWork />
       <About />
-      <CTA />
+      <Contact />
       <Footer />
     </div>
   );

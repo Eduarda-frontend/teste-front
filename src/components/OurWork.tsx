@@ -41,7 +41,7 @@
             </div>
 
             <div className="flex justify-center">
-              <button className="flex bg-gradient-primary py-4 px-24 rounded-md text-white text-primary hover:bg-white/90 hover:shadow-glow group">
+              <button className="flex bg-gradient-primary py-4 font-urbanist px-24 rounded-md text-white text-primary hover:bg-white/90 hover:shadow-glow group">
                 Conheça mais
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </button>
