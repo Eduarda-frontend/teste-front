@@ -11,7 +11,7 @@ const Hero = () => {
       {/* Content */}
       <div className="relative z-10 container mx-auto px-6 text-center text-white ">
         <div className="max-w-[684px] mx-auto">
-          <h2 className="text-3xl md:text-7xl font-bold mb-6 leading-tight">
+          <h2 className="text-3xl md:text-7xl font-urbanist font-semibold mb-6 leading-tight">
               &lt;/Criamos juntos seu universo  
               <span className="brush-highlight ps-2">digital único</span>
           </h2>

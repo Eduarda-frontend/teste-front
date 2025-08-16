@@ -10,7 +10,7 @@
       <section className="py-24 bg-background px-2">
         <div className="container grid md:grid-cols-[1fr_2fr] justify-self-ender items-center lg:gap-5">
           <div className="md:mb-16 justify-self-start">
-            <p className="font-urbanist text-sm lg:text-2xl text-primary-foreground max-w-2xl mx-auto">
+            <p className="font-urbanist font-extrabold text-sm lg:text-2xl text-primary-foreground max-w-2xl mx-auto">
               Conheça
             </p>
             <h2 className="font-urbanist font-extrabold mb-4 text-primary-foreground  text-[32px] md:text-[84px]">
