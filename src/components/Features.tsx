@@ -1,55 +1,50 @@
 import { Card } from "@/components/ui/card";
-import { Zap, Shield, Sparkles, Rocket } from "lucide-react";
+import build from '@/assets/build.svg';
+import actionKey from '@/assets/action_key.svg';
+import search from '@/assets/sync_saved_locally.svg';
 
 const Features = () => {
   const features = [
     {
-      icon: <Zap className="h-8 w-8" />,
-      title: "Lightning Fast",
-      description: "Built for speed with modern architecture that scales with your needs."
+      icon: <img src={search} alt="Icone Lupa"/>,
+      title: "Sites personalizados",
+      description: "Criamos sites sob medida que refletem a essência da sua marca."
     },
     {
-      icon: <Shield className="h-8 w-8" />,
-      title: "Secure by Default",
-      description: "Enterprise-grade security with end-to-end encryption and privacy controls."
+      icon:   <img src={actionKey} alt="Icone chave de fendas"/>,
+      title: "SEO",
+      description: "Maximizamos a visibilidade da sua marca nos resultados de pesquisa, aumentando o tráfego e as conversões. "
     },
     {
-      icon: <Sparkles className="h-8 w-8" />,
-      title: "AI-Powered",
-      description: "Intelligent automation that learns from your workflow and adapts."
-    },
-    {
-      icon: <Rocket className="h-8 w-8" />,
-      title: "Deploy Instantly",
-      description: "From idea to production in minutes with our streamlined deployment."
+      icon: <img src={build} alt="Icone descktop" />,
+      title: "Manutenção e Suporte",
+      description: "Estamos aqui para garantir que seu site permaneça atualizado, seguro e funcionando sem problemas, para que você possa focar no crescimento do seu negócio.",
+      color: "text-white bg-gradient-primary"
     }
   ];
 
   return (
-    <section className="py-24 bg-gradient-subtle">
-      <div className="container mx-auto px-6">
+    <section className="py-24 bg-gray-100 min-h-screen">
+      <div className="container mx-auto px-10 lg:px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-foreground">
-            Why Choose Our Platform?
+          <h2 className="text-3xl lg:text-7xl font-urbanist font-black mb-4 text-primary-foreground">
+              O que nós fazemos
           </h2>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Everything you need to turn your vision into reality, backed by cutting-edge technology.
-          </p>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
           {features.map((feature, index) => (
             <Card 
               key={index} 
-              className="p-8 text-center hover:shadow-card transition-all duration-300 hover:-translate-y-2 border-0 bg-card/50 backdrop-blur-sm"
+              className={`${feature.color} p-8 hover:shadow-card transition-all duration-300 hover:-translate-y-2 border-0`}
             >
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-primary rounded-2xl mb-6 text-white">
+              <div className="inline-flex items-center justify-center w-16 h-16 mb-6 text-white">
                 {feature.icon}
               </div>
-              <h3 className="text-xl font-semibold mb-4 text-card-foreground">
+              <h3 className={`${feature.color ? "text-white" : ""} text-xl lg:text-2xl font-black mb-4 text-primary-foreground`}>
                 {feature.title}
               </h3>
-              <p className="text-muted-foreground">
+              <p className={`${feature.color ? "text-white" : "text-gray-600"} pe-5 text-base`}>
                 {feature.description}
               </p>
             </Card>
