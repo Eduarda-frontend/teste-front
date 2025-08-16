@@ -1,4 +1,9 @@
-import { Github, Twitter, Linkedin, Mail } from "lucide-react";
+import { Instagram , Linkedin, Facebook  } from "lucide-react";
+import whatsappIcon from "@/assets/whatsapp.svg"
+
+import logoOrbz from "@/assets/logo.svg"
+import { Link } from "react-router-dom";
+
 
 const Footer = () => {
   const links = {
@@ -11,91 +16,63 @@ const Footer = () => {
   return (
     <footer className="bg-foreground text-background py-16">
       <div className="container mx-auto px-6">
-        <div className="grid md:grid-cols-5 gap-8 mb-12">
+        <div className="grid grid-cols-2 gap-8 mb-12">
           <div className="md:col-span-1">
-            <h3 className="text-2xl font-bold mb-4 bg-gradient-primary bg-clip-text text-transparent">
-              YourBrand
-            </h3>
-            <p className="text-background/80 mb-6">
-              Building the future of development, one innovation at a time.
+            <h1>
+                <Link to={"/"}><img src={logoOrbz} alt="Logo Orbz" className="w-32px w-[127px] lg:w-[213px]"/></Link>
+            </h1>
+            <p className="text-background/80 w-[187px] md:w-[341px] font-archivo text-xs md:text-xl">
+            Em busca de um site que realmente se destaque?  Solicite um orçamento hoje e dê o próximo passo para o sucesso online.
             </p>
-            <div className="flex space-x-4">
-              <a href="#" className="text-background/60 hover:text-background transition-colors">
-                <Github className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-background/60 hover:text-background transition-colors">
-                <Twitter className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-background/60 hover:text-background transition-colors">
-                <Linkedin className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-background/60 hover:text-background transition-colors">
-                <Mail className="h-5 w-5" />
-              </a>
-            </div>
+           
           </div>
           
-          <div>
-            <h4 className="font-semibold mb-4">Product</h4>
-            <ul className="space-y-2">
-              {links.product.map((link, index) => (
-                <li key={index}>
-                  <a href="#" className="text-background/80 hover:text-background transition-colors">
-                    {link}
-                  </a>
+          
+          <div className="flex justify-between items-end flex-col p-3 lg:p-0">
+            <ul className= "hidden lg:grid lg:grid-cols-5 justify-items-center gap-6 xl:justify-items-center font-urbanist text-2xl font-semibold">
+                  <li>
+                      <a href="#">Home </a>
+                  </li>
+                  <li>
+                      <a href="#">Serviços </a>
+                  </li>
+                  <li>
+                      <a href="#">Portifólio </a>
+                  </li>
+                  <li>
+                      <a href="#">Nós</a>
+                  </li>
+                  <li>
+                      <a href="#">Contato </a>
+                  </li>
+            </ul>
+            <ul className="flex md:grid md:grid-cols-4 gap-3 md:gap-8">
+                <li>
+                    <a href="#">
+                        <img src={whatsappIcon} alt="Icone Whatsapp" className="lg:h-12 lg:w-12"  />
+                    </a>
                 </li>
-              ))}
+                <li>
+                    <a href="#" className="text-background/60 hover:text-background transition-colors">
+                        <Instagram className="lg:h-12 lg:w-12 stroke-white/100 "/>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" className="text-background/60 hover:text-background transition-colors">
+                        <Facebook className="lg:h-12 lg:w-12" fill="white"  />
+                    </a>
+                </li>
+                <li>
+                    <a href="#" className="text-background/60 hover:text-background transition-colors">
+                        <Linkedin className="lg:h-12 lg:w-12" fill="white"  />
+                    </a>
+                </li>
             </ul>
           </div>
           
-          <div>
-            <h4 className="font-semibold mb-4">Company</h4>
-            <ul className="space-y-2">
-              {links.company.map((link, index) => (
-                <li key={index}>
-                  <a href="#" className="text-background/80 hover:text-background transition-colors">
-                    {link}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
           
-          <div>
-            <h4 className="font-semibold mb-4">Resources</h4>
-            <ul className="space-y-2">
-              {links.resources.map((link, index) => (
-                <li key={index}>
-                  <a href="#" className="text-background/80 hover:text-background transition-colors">
-                    {link}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-          
-          <div>
-            <h4 className="font-semibold mb-4">Legal</h4>
-            <ul className="space-y-2">
-              {links.legal.map((link, index) => (
-                <li key={index}>
-                  <a href="#" className="text-background/80 hover:text-background transition-colors">
-                    {link}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
-        
-        <div className="border-t border-background/20 pt-8 flex flex-col md:flex-row justify-between items-center">
-          <p className="text-background/60 text-sm">
-            © 2024 YourBrand. All rights reserved.
-          </p>
-          <p className="text-background/60 text-sm mt-4 md:mt-0">
-            Made with ❤️ for developers worldwide
-          </p>
-        </div>
+      
       </div>
     </footer>
   );
