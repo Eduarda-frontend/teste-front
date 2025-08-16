@@ -4,13 +4,13 @@ import { Instagram , Linkedin, Facebook  } from "lucide-react";
 
 import whatsappIcon from "@/assets/whatsapp.svg"
 import logoOrbz from "@/assets/logo.svg"
-import { Menubar, MenubarContent, MenubarItem, MenubarMenu, MenubarSub, MenubarSubContent, MenubarSubTrigger, MenubarTrigger } from "./ui/menubar";
+import { Menubar, MenubarContent, MenubarItem, MenubarMenu, MenubarTrigger } from "./ui/menubar";
 
 const Header = () => {
     return (
         <header className="grid grid-cols-[1fr_2fr_1fr] lg:grid-cols-[1fr_2fr_1fr] px-4 md:pe-8 justify-items-end items-center bg-foreground text-background py-4">
             <h1>
-                <Link to={"/"}><img src={logoOrbz} alt="Logo Orbz" className="w-32 md:w-192px"/></Link>
+                <Link to={"/"}><img src={logoOrbz} alt="Logo Orbz" className="w-32px lg:w-192px"/></Link>
             </h1>
             <ul className= "hidden lg:grid lg:grid-cols-5 justify-items-center xl:justify-items-end gap-8 font-urbanist text-2xl font-semibold">
                 <li>
