@@ -5,8 +5,8 @@ import Formulario from "./Form";
 
 const Contact = () => {
   return (
-    <section className="grid lg:grid-cols-2 gap-8 p-12 md:p-24 min-h-screen order-2 md:order-1">
-      <div className="container mx-auto px-10 lg:px-26">
+    <section className="grid lg:grid-cols-2  px-0 gap-8 p-12 md:p-24 min-h-screen order-2 md:order-1">
+      <div className="container mx-auto md:px-10 lg:px-26">
 
           <h2 className="text-[32px] md:text-[84px] font-urbanist font-extrabold mb-4 text-primary-foreground leading-none">
             Entre em contato
@@ -39,7 +39,6 @@ const Contact = () => {
           </ul>
         </div>
         <div className="container mx-auto lg:px-20 ">
-
             <p className="text-[32px] md:text-[48px] pb-4 font-urbanist font-black mb-4 text-primary-foreground leading-none">
               Peça um orçamento!
             </p>    

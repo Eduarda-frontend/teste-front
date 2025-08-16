@@ -9,7 +9,7 @@ import About from "@/components/About";
 
 const Index = () => {
   return (
-    <div className="min-w-[396px]">
+    <div className="min-w-[396px] overflow-x-hidden">
       <Header/>
       <Hero />
       <Services />

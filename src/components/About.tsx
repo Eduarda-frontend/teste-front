@@ -31,14 +31,14 @@ const Services = () => {
                 <div className="inline-flex items-center justify-center w-16 h-16 mb-6 text-white">
                   {about.icon}
                 </div>
-                <h3 className="text-4xl w-16 font-urbanist font-semibold mb-4 text-gray-600">
+                <h3 className="text-2xl lg:text-4xl w-16 font-urbanist font-semibold mb-4 text-gray-600">
                   {about.title}
                 </h3>
               </li>
           ))}
         </ul>
 
-      <div className="container mx-auto px-10 lg:px-14 order-1 md:order-1">
+      <div className="container mx-auto p-0 lg:px-14 order-1 md:order-1">
 
           <h2 className="text-[55px] font-urbanist font-black mb-4 text-primary-foreground leading-none">
           Na Orbz a criatividade encontra a tecnologia
