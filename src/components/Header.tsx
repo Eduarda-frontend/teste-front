@@ -4,14 +4,15 @@ import { Instagram , Linkedin, Facebook  } from "lucide-react";
 
 import whatsappIcon from "@/assets/whatsapp.svg"
 import logoOrbz from "@/assets/logo.svg"
+import { Menubar, MenubarContent, MenubarItem, MenubarMenu, MenubarSub, MenubarSubContent, MenubarSubTrigger, MenubarTrigger } from "./ui/menubar";
 
 const Header = () => {
     return (
-        <header className="grid md:grid-cols-[1fr_2fr_1fr] justify-items-end items-center bg-foreground text-background py-4">
+        <header className="grid grid-cols-[1fr_2fr_1fr] lg:grid-cols-[1fr_2fr_1fr] px-4 md:pe-8 justify-items-end items-center bg-foreground text-background py-4">
             <h1>
-                <Link to={"/"}><img src={logoOrbz} alt="Logo Orbz" className="w-192px"/></Link>
+                <Link to={"/"}><img src={logoOrbz} alt="Logo Orbz" className="w-32 md:w-192px"/></Link>
             </h1>
-            <ul className= "grid md:grid-cols-5 justify-items-end gap-8 font-urbanist text-2xl font-semibold">
+            <ul className= "hidden lg:grid lg:grid-cols-5 justify-items-center xl:justify-items-end gap-8 font-urbanist text-2xl font-semibold">
                 <li>
                     <a href="#">Home </a>
                 </li>
@@ -22,13 +23,13 @@ const Header = () => {
                     <a href="#">Portifólio </a>
                 </li>
                 <li>
-                    <a href="#">Nós </a>
+                    <a href="#">Nós</a>
                 </li>
                 <li>
                     <a href="#">Contato </a>
                 </li>
             </ul>
-            <ul className="grid md:grid-cols-4 gap-8 pe-20">
+            <ul className="flex md:grid md:grid-cols-4 gap-3 md:gap-8 lg:pe-5 xl:pe-20">
                 <li>
                     <a href="#">
                         <img src={whatsappIcon} alt="Icone Whatsapp" className="h-5 w-5"  />
@@ -50,6 +51,22 @@ const Header = () => {
                     </a>
                 </li>
             </ul>
+            <Menubar className="lg:hidden">
+                <MenubarMenu>
+                    <MenubarTrigger className="h-4">
+                        <span className="block h-0.5 bg-white w-full"></span>
+                        <span className="block h-0.5 bg-white w-full"></span>
+                        <span className="block h-0.5 bg-white w-full"></span>
+                    </MenubarTrigger>
+                    <MenubarContent>
+                        <MenubarItem><a href="#">Home</a></MenubarItem>
+                        <MenubarItem><a href="#">Serviços </a></MenubarItem>
+                        <MenubarItem><a href="#">Portifólio </a></MenubarItem>
+                        <MenubarItem><a href="#">Nós </a></MenubarItem>
+                        <MenubarItem><a href="#">Contato </a></MenubarItem>
+                    </MenubarContent>
+                </MenubarMenu>
+            </Menubar>
         </header>
     )
 }

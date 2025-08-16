@@ -7,7 +7,7 @@ import  Header  from "@/components/Header";
 
 const Index = () => {
   return (
-    <div className="min-h-screen">
+    <div className="min-w-[396px]">
       <Header/>
       <Hero />
       <Features />
